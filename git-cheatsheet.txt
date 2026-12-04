@@ -1,0 +1,33 @@
+GIT CHEATSHEET
+
+НАСТРОЙКА
+git config --global user.name "ник"
+git config --global user.email "почта"
+
+ЛОКАЛЬНЫЙ РЕПОЗИТОРИЙ
+git init -b main          - создать репозиторий с веткой main
+git status                - состояние файлов
+git add .                 - добавить все файлы в индекс
+git commit -m "текст"     - создать коммит
+git log --oneline         - краткая история коммитов
+git show <хеш>            - детали коммита и diff
+
+ВЕТКИ
+git branch                - список веток
+git switch -c имя         - создать и переключиться
+git switch имя            - переключиться
+git branch -d имя         - удалить слитую ветку
+git branch -D имя         - удалить ветку принудительно
+
+УДАЛЁННЫЙ РЕПОЗИТОРИЙ
+git remote add origin URL       - привязать репозиторий
+git remote -v                   - показать адреса
+git push -u origin ветка        - первая отправка ветки
+git pull                        - получить изменения
+git fetch --prune               - обновить список веток
+
+ПРОБЛЕМЫ И РЕШЕНИЯ
+- Ошибка авторизации: удалить записи в «Диспетчере учётных данных Windows» и повторить push.
+- "no upstream branch": git push --set-upstream origin имя_ветки
+- push rejected (fetch first): git pull --no-rebase --allow-unrelated-histories origin main
+- Pager (:) в git log: нажать q
